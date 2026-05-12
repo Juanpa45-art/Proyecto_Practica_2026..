@@ -69,3 +69,14 @@ Los usuarios pueden utilizar el sistema fácilmente mediante una interfaz sencil
 - Realizar commits
 - Sincronizar con GitHub
 
+## Detalle del cronograma
+Cada etapa del proyecto será realizada de forma progresiva durante el ciclo lectivo.
+
+## Detalle técnico
+Se utilizará Git Bash como herramienta principal para el control de versiones.
+
+## Detalle económico
+El proyecto no requiere inversión monetaria significativa.
+
+## Detalle operativo
+El sistema será administrado por estudiantes mediante comandos básicos.
