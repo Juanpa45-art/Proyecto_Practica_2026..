@@ -38,3 +38,34 @@ Estudiantes y desarrolladores principiantes.
 
 ## Alcance del proyecto
 Aplicar conceptos básicos de control de versiones en proyectos pequeños.
+
+## Cronograma de actividades
+- Análisis del proyecto
+- Desarrollo
+- Pruebas
+- Implementación
+
+## Estudio de factibilidad
+
+### Técnica
+El proyecto puede desarrollarse utilizando Git, GitHub y herramientas básicas de programación.
+
+### Económica
+No requiere grandes costos económicos debido al uso de software gratuito.
+
+### Operativa
+Los usuarios pueden utilizar el sistema fácilmente mediante una interfaz sencilla.
+
+## Requerimientos Funcionales
+
+### Requisitos generales
+- Control de versiones
+- Gestión de cambios
+- Organización del proyecto
+
+### Requisitos funcionales
+- Crear repositorios
+- Registrar cambios
+- Realizar commits
+- Sincronizar con GitHub
+
