@@ -80,3 +80,12 @@ El proyecto no requiere inversión monetaria significativa.
 
 ## Detalle operativo
 El sistema será administrado por estudiantes mediante comandos básicos.
+
+## Script calculador de edad
+
+El script permite calcular la edad de una persona a partir de su fecha de nacimiento.
+
+### Cómo ejecutarlo
+
+```bash
+python edad.py

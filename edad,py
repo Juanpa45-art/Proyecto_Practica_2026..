@@ -1,0 +1,13 @@
+from datetime import datetime
+
+fecha = input("Ingrese su fecha de nacimiento (dd/mm/aaaa): ")
+
+nacimiento = datetime.strptime(fecha, "%d/%m/%Y")
+hoy = datetime.today()
+
+edad = hoy.year - nacimiento.year
+
+if (hoy.month, hoy.day) < (nacimiento.month, nacimiento.day):
+    edad -= 1
+
+print("Tu edad es:", edad)
