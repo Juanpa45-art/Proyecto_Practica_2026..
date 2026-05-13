@@ -1,0 +1,4 @@
+Comando: git branch -a
+
+Función:
+Muestra todas las ramas del repositorio, tanto locales como remotas.
