@@ -2,3 +2,10 @@ Comando: git branch -a
 
 Función:
 Muestra todas las ramas del repositorio, tanto locales como remotas.
+
+Comando para cambiar de rama:
+
+git checkout nombre_rama
+
+Ejemplo:
+git checkout TP1-Git-Rama1
